@@ -1,0 +1,57 @@
+[
+  {
+    "id": "galettes-sarrasin",
+    "title": "Galettes de sarrasin complètes",
+    "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200&auto=format&fit=crop",
+    "time": "25 min",
+    "ingredients": [
+      "250 g de farine de sarrasin",
+      "1 œuf (optionnel)",
+      "350–400 ml d’eau",
+      "1 pincée de sel",
+      "Garniture : jambon, œuf, fromage, ou version veggie"
+    ],
+    "steps": [
+      "Mélanger farine, sel, eau (et œuf) pour une pâte fluide. Reposer 30 min si possible.",
+      "Huiler une crêpière, verser une louche, étaler finement.",
+      "Cuire 1–2 min par face, garnir et plier."
+    ]
+  },
+  {
+    "id": "pain-rapide-riz-mais",
+    "title": "Pain sans gluten (riz & maïs) rapide",
+    "image": "https://images.unsplash.com/photo-1461632830798-3adb3034e4f6?q=80&w=1200&auto=format&fit=crop",
+    "time": "1 h",
+    "ingredients": [
+      "200 g farine de riz + 150 g farine de maïs",
+      "100 g fécule (maïs/pomme de terre)",
+      "8 g gomme xanthane (ou psyllium 10 g)",
+      "1 sachet levure boulangère sans gluten",
+      "350 ml eau tiède, 20 g huile, 8 g sel"
+    ],
+    "steps": [
+      "Mélanger ingrédients secs. Ajouter eau et huile, battre 3–4 min.",
+      "Verser en moule, lever 30–40 min au tiède.",
+      "Cuire 35–40 min à 200°C. Refroidir sur grille."
+    ]
+  },
+  {
+    "id": "brownies-amandes",
+    "title": "Brownies fondants amandes-cacao",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=1200&auto=format&fit=crop",
+    "time": "30 min",
+    "ingredients": [
+      "200 g chocolat noir",
+      "120 g beurre",
+      "120 g sucre",
+      "3 œufs",
+      "120 g poudre d’amandes",
+      "1 pincée de sel"
+    ],
+    "steps": [
+      "Fondre chocolat et beurre. Fouetter sucre et œufs.",
+      "Incorporer chocolat fondu, poudre d’amandes et sel.",
+      "Cuire 18–20 min à 180°C."
+    ]
+  }
+]

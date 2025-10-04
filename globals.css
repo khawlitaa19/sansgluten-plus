@@ -1,0 +1,20 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-50 text-slate-800;
+  background-image: radial-gradient(closest-side, #ffffff, #f5fffd);
+}
+
+.leaf-bg {
+  background-image:
+    url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 200 200"><g fill="none" stroke="%2323a89d" stroke-width="1" opacity="0.25"><path d="M20 140c40-40 80-40 120 0-40 40-80 40-120 0z"/><path d="M40 40c30 40 70 40 120 0-30-40-70-40-120 0z"/></g></svg>');
+  background-repeat: repeat;
+  background-size: 300px 300px;
+}
+
+.card { @apply bg-white rounded-2xl shadow-md p-6; }
+.btn { @apply rounded-xl px-4 py-2 bg-seagreen-400 hover:bg-seagreen-500 text-white transition; }
+.input { @apply border rounded-xl px-4 py-2 w-full focus:outline-none focus:ring-2 focus:ring-seagreen-400; }

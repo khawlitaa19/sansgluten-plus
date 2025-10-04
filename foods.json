@@ -1,0 +1,28 @@
+{
+  "autorises": [
+    "Riz, maïs, sarrasin (blé noir), millet, sorgho, teff",
+    "Quinoa, amarante",
+    "Pommes de terre, patates douces, manioc",
+    "Légumineuses : lentilles, pois chiches, haricots",
+    "Fruits, légumes, fruits à coque, graines",
+    "Viandes, poissons, œufs (non panés, non marinés au soja contenant blé)",
+    "Laits, yaourts nature, fromages (vérifier additifs)",
+    "Huiles végétales, beurre, herbes et épices pures",
+    "Boissons : eau, café, thé, vin pur, cidre pur"
+  ],
+  "interdits": [
+    "Blé (y compris épeautre, petit épeautre/spelta, kamut), orge, seigle",
+    "Triticale et dérivés (semoule, couscous, boulghour, seitan, chapelure)",
+    "Bières et ales à base d’orge (sauf certifiées sans gluten)",
+    "Sauces industrielles contenant blé (soja, teriyaki, roux, certains bouillons)",
+    "Charcuteries/falafels/panures contenant farine de blé",
+    "Farines et pâtes classiques, pains et viennoiseries au blé",
+    "Certains bonbons et barres (malt d’orge), mueslis non certifiés"
+  ],
+  "attention": [
+    "Avoine : tolérée si certifiée sans gluten (risque de contamination croisée)",
+    "Frites : ok si friteuse dédiée (sinon contamination croisée)",
+    "Fromages frais et yaourts aromatisés : vérifier amidons modifiés",
+    "Sauces et épices mélangées : vérifier anti‑agglomérants"
+  ]
+}
